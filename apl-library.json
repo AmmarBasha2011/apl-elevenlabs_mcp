@@ -1,0 +1,20 @@
+{
+  "name": "elevenlabs_mcp",
+  "package": "elevenlabs-mcp",
+  "version": "1.0.0",
+  "title": "مكتبة elevenlabs_mcp للغة APL",
+  "description": "مكتبة elevenlabs_mcp للغة APL. كلمات عربية للغة APL تلف حزمة elevenlabs_mcp.",
+  "entry": "elevenlabs_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "elevenlabs-mcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "elevenlabs_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-elevenlabs_mcp"
+}
