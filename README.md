@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة elevenlabs_mcp للغة APL
 
 مكتبة elevenlabs_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `elevenlabs_mcp`.
